@@ -1,1 +1,41 @@
-
+[
+  {
+    "id": 1,
+    "employe": "Jean Dupont",
+    "service": "IT",
+    "type": "Congés payés",
+    "dateDebut": "2024-01-15",
+    "dateFin": "2024-01-19",
+    "status": "approved",
+    "manager": "Marie Martin",
+    "commentaire": "Congés approuvés pour vacances",
+    "created_at": "2024-01-01T10:00:00.000Z",
+    "updated_at": "2024-01-01T10:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "employe": "Sophie Leroy",
+    "service": "Marketing",
+    "type": "RTT",
+    "dateDebut": "2024-02-01",
+    "dateFin": "2024-02-02",
+    "status": "pending",
+    "manager": "Pierre Bernard",
+    "commentaire": "À valider par le manager",
+    "created_at": "2024-01-02T14:30:00.000Z",
+    "updated_at": "2024-01-02T14:30:00.000Z"
+  },
+  {
+    "id": 3,
+    "employe": "Thomas Moreau",
+    "service": "Finance",
+    "type": "Congés maladie",
+    "dateDebut": "2024-01-10",
+    "dateFin": "2024-01-12",
+    "status": "approved",
+    "manager": "Marie Martin",
+    "commentaire": "Certificat médical fourni",
+    "created_at": "2024-01-03T09:15:00.000Z",
+    "updated_at": "2024-01-03T09:15:00.000Z"
+  }
+]
